@@ -72,7 +72,7 @@ Every chart has a suitable title and axis labels (where axes apply).
 ├── Car_sales.pdf   # Exported dashboard (Sales and Service pages)
 └── README.md
 ```
-
+PUBLIC LINK TO DATA STUDIO PAGE:https://datastudio.google.com/s/pLAe-Vb8FDI
 ## How to Recreate
 
 1. Upload the dataset files to Google Drive and open them as Google Sheets.
